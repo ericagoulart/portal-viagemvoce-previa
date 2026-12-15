@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Prévia do portal Viagem Você (rascunho)</title>
 <style>
-:root{--ink:#141414;--g9:#262626;--muted:#5f5f5f;--g3:#bdbdbd;--sand:#ffffff;--line:#e3e3e3;--card:#fff;--yellow:#FFF500;--yellow-h:#E8DF00;--ochre:#8C7D00;--ochre-l:#C2B000}
+:root{--ink:#141414;--g9:#262626;--muted:#5f5f5f;--g3:#bdbdbd;--sand:#ffffff;--line:#e3e3e3;--card:#fff;--yellow:#FFF500;--yellow-h:#E8DF00;--wine:#6B1F2E;--wine-l:#8E3446}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55}
 a{color:inherit}
@@ -25,15 +25,16 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdro
 .btn.s{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.s:hover{background:var(--ink);color:#fff}
 .hero .btn.s{color:#fff;border-color:var(--g3)}.hero .btn.s:hover{background:#fff;color:var(--ink)}
 .btn.g{background:var(--yellow);color:var(--ink)}.btn.g:hover{background:var(--yellow-h)}
-.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;background:#333 center/cover no-repeat}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.6))}
-.hero .wrap{position:relative;padding-bottom:64px}
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;background:#333;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:center/cover no-repeat;transform:scaleX(-1);z-index:0}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.6))}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px}
 .hero h1{font-size:clamp(32px,5vw,52px);font-weight:500;letter-spacing:-.015em;line-height:1.1;margin:0 0 14px;max-width:760px}
 .hero p{font-size:19px;max-width:620px;margin:0 0 24px;opacity:.95}
-.hero .cap{position:absolute;right:20px;bottom:16px;font-size:12px;opacity:.8}
+.hero .cap{position:absolute;z-index:2;right:20px;top:16px;font-size:12px;opacity:.8}
 .stats{display:flex;gap:26px;margin-top:26px;font-size:14px}.stats b{display:block;font-size:26px;font-weight:500;color:var(--yellow)}
 section{padding:104px 0}
-.kick{color:var(--ochre);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.kick{color:var(--wine);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
 h2{font-size:clamp(26px,3.2vw,34px);font-weight:500;letter-spacing:-.01em;margin:8px 0 12px}
 .lead{color:var(--muted);max-width:680px;margin:0 0 30px}
 .grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
@@ -42,15 +43,15 @@ h2{font-size:clamp(26px,3.2vw,34px);font-weight:500;letter-spacing:-.01em;margin
 .card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{margin:0;font-size:18px;font-weight:500;line-height:1.35}
 .card p{margin:0;color:var(--muted);font-size:14.5px}
-.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--ochre);text-transform:uppercase;letter-spacing:.06em}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--wine);text-transform:uppercase;letter-spacing:.06em}
 .date{font-size:13px;color:#8a8a8a}
-.more{margin-top:auto;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--ochre-l);text-underline-offset:4px;font-size:14.5px}
+.more{margin-top:auto;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--wine-l);text-underline-offset:4px;font-size:14.5px}
 .ph{display:inline-block;background:#efefef;border:1px dashed #9a9a9a;color:#444;border-radius:2px;padding:1px 7px;font-size:13px}
 .noimg{display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;text-align:center;padding:10px;background:linear-gradient(135deg,#1c1c1c,#5a5a5a)}
 .badge{position:absolute;top:0;left:0;background:var(--ink);color:#fff;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px}
 .facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
 .facts b{display:block;color:var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
-.quote{font-style:italic;color:var(--ink);border-left:2px solid var(--ochre-l);padding:2px 0 2px 14px;font-size:14.5px}
+.quote{font-style:italic;color:var(--ink);border-left:2px solid var(--wine-l);padding:2px 0 2px 14px;font-size:14.5px}
 .how{margin-top:36px;border-top:1px solid var(--line);padding:24px 0 0;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .how p{margin:0;flex:1;min-width:260px}
 .alt{background:#fafafa}
@@ -58,7 +59,7 @@ h2{font-size:clamp(26px,3.2vw,34px);font-weight:500;letter-spacing:-.01em;margin
 .community .lead{color:#cfcfcf}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{border:1px solid rgba(255,255,255,.28);padding:6px 12px;border-radius:2px;font-size:13px;color:#ddd}
-.disc{border-left:2px solid var(--ochre-l);padding:4px 0 4px 14px;font-size:14px;color:var(--muted);margin-bottom:24px}
+.disc{border-left:2px solid var(--wine-l);padding:4px 0 4px 14px;font-size:14px;color:var(--muted);margin-bottom:24px}
 .shopcols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .item{display:flex;gap:14px;padding:18px 0;align-items:center;border-bottom:1px solid var(--line)}
 .item div{flex:1}.item h4{margin:0 0 3px;font-size:16px;font-weight:500}.item p{margin:0;font-size:13.5px;color:var(--muted)}
@@ -94,7 +95,8 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-
   </div>
 </header>
 
-<div id="topo" class="hero" style="background-image:url('https://static.wixstatic.com/media/f84f36_b087da618ad9479eb7bd243f18036f73~mv2.jpg/v1/fill/w_1800,h_1000,al_c,q_80/torres.jpg')">
+<div id="topo" class="hero">
+  <div class="hero-bg" style="background-image:url('https://static.wixstatic.com/media/f84f36_b087da618ad9479eb7bd243f18036f73~mv2.jpg/v1/fill/w_1800,h_1000,al_c,q_80/torres.jpg')"></div>
   <div class="wrap">
     <h1>Viajar sozinha me ensinou a viajar com mais gente.</h1>
     <p>Roteiros reais, dicas de quem já esteve lá e grupos de viagem com a Erica como anfitriã. <span class="ph">título e frase são exemplo, a aprovar</span></p>
